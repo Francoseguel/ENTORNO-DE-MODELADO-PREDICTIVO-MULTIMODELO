@@ -1,0 +1,9 @@
+
+columnas_fechas_envios:
+  - fecha_envio
+  - fecha_entrega
+
+columnas_strings_envios:
+  - cliente
+  - ciudad_destino
+  - estado
