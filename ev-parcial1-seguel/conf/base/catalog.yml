@@ -1,0 +1,45 @@
+# Here you can define all your datasets by using simple YAML syntax.
+#
+# Documentation for this file format can be found in "The Data Catalog"
+# Link: https://docs.kedro.org/en/stable/catalog-data/introduction/#data-catalog
+
+
+envios_raw:
+  type: pandas.CSVDataset
+  filepath: data/01_raw/envios.csv
+  load_args:
+    encoding: utf-8
+ 
+incidencias_raw:
+  type: pandas.CSVDataset
+  filepath: data/01_raw/incidencias.csv
+  load_args:
+    encoding: utf-8
+ 
+rutas_raw:
+  type: pandas.CSVDataset
+  filepath: data/01_raw/rutas.csv
+  load_args:
+    encoding: utf-8
+ 
+vehiculos_raw:
+  type: pandas.CSVDataset
+  filepath: data/01_raw/vehiculos.csv
+  load_args:
+    encoding: utf-8
+ 
+# ===== DATOS LIMPIOS =====
+envios_cleaned:
+  type: pandas.CSVDataset
+  filepath: data/02_intermediate/envios_cleaned.csv
+ 
+# ===== DATOS INTEGRADOS =====
+dataset_integrado:
+  type: pandas.CSVDataset
+  filepath: data/03_primary/dataset_integrado.csv
+ 
+# ===== REPORTES =====
+reporte_calidad:
+  type: pandas.JSONDataset
+  filepath: data/08_reporting/reporte_calidad.json
+
