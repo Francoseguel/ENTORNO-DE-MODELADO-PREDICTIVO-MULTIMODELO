@@ -1,0 +1,39 @@
+# ===== DATOS ORIGINALES (RAW) =====
+envios_raw:
+  type: kedro_datasets.pandas.csv_dataset.CSVDataset
+  filepath: data/01_raw/envios.csv
+  load_args:
+    encoding: utf-8
+
+incidencias_raw:
+  type: kedro_datasets.pandas.CSVDataset
+  filepath: data/01_raw/incidencias.csv
+  load_args:
+    encoding: utf-8
+
+rutas_raw:
+  type: kedro_datasets.pandas.CSVDataset
+  filepath: data/01_raw/rutas.csv
+  load_args:
+    encoding: utf-8
+
+vehiculos_raw:
+  type: kedro_datasets.pandas.CSVDataset
+  filepath: data/01_raw/vehiculos.csv
+  load_args:
+    encoding: utf-8
+
+# ===== DATOS LIMPIOS (INTERMEDIATE) =====
+envios_cleaned:
+  type: kedro_datasets.pandas.CSVDataset
+  filepath: data/02_intermediate/envios_cleaned.csv
+
+# ===== DATOS INTEGRADOS (PRIMARY) =====
+dataset_integrado:
+  type: kedro_datasets.pandas.CSVDataset
+  filepath: data/03_primary/dataset_integrado.csv
+
+# ===== REPORTES (REPORTING) =====
+reporte_calidad:
+  type: kedro_datasets.json.JSONDataset
+  filepath: data/08_reporting/reporte_calidad.json
